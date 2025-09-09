@@ -1,0 +1,107 @@
+body{
+    background:url(AFAAAAAAA.jpg);
+    background-size: cover;
+    background-repeat: no-repeat; /* supaya tidak diulang */
+    margin-left: 2%;
+}
+
+.bodybox {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-top: 2% ;
+    font-family: Arial, sans-serif;
+}
+
+.login-box i{
+    margin-top:-20%;
+    margin-bottom:-30%;
+    font-family: "robotto";
+    font-size: 100px;
+    color: white;
+    font-weight: bold;
+}
+
+.login-box .kecik{
+    font-family: "roboto";
+    font-size: 50px;
+    color: white;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.login-box {
+    width: 550px;  
+    height: 450px;        
+    padding: 40px;    
+    background: #1e1e2f;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.6);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-box input {
+    width: 90%;
+    height: 20px;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 6px;
+    background: #2c2c3e; /* abu tua */
+    color: #fff;
+    font-size: 14px;
+    }
+
+.login-box input::placeholder {
+    color: #aaa;
+    }
+
+.login-box button {
+    width: 50%;
+    padding: 12px;
+    margin-top: 15px;
+    background: linear-gradient(90deg, #0052cc, #007bff); /* biru gelap ke terang */
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    background: linear-gradient(90deg, #003d99, #0052cc);
+}
+
+.input-group {
+    position: relative;
+    width: 95%;
+}
+
+.input-group input {
+    width: 94%;
+    height: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #2c2c3e;
+    color: #fff;
+    font-size: 16px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 15px;
+    top: 32%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #aaa;
+    font-size: 18px;
+}
+.toggle-password:hover {
+    color: #fff;
+}
